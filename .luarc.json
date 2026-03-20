@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LuaLS/vscode-lua/master/setting/schema.json",
+
+  // --- Workspace settings ----------------------------------------------
+  "workspace": {
+    // Tell the server to *skip* these top-level dirs completely
+    "ignoreDir": [
+      ".git",            // always safe to skip
+      "node_modules",    // if you have JS tooling in here
+      "dist", "build",   // generated artefacts
+      "Downloads", "Documents" // whatever is heavy in your home dir
+    ],
+
+    // Disable the annoying “Do you want to configure third-party libs?”
+    "checkThirdParty": false,
+
+    // Cut preload RAM usage in half (tweak if you like)
+    "maxPreload": 2500,
+    "preloadFileSize": 200        // kB
+  },
+
+  // --- Diagnostics ------------------------------------------------------
+  "diagnostics": {
+    "globals": ["vim"]             // don’t warn about the Vim API
+  }
+}
+
